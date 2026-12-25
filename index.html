@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tracefold · Proposal review</title><link rel="stylesheet" href="style.css">
+<header><div class="wrap line"><div class="brand"><svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><path d="M2 6h36L25 19H2ZM2 22h22L11 35H2Z" fill="#ef612e"/></svg>Tracefold</div><nav><button id="demo">Sample</button><button onclick="window.print()">Print</button><button class="ink" id="edit">Edit documents ↗</button></nav></div></header>
+<main class="wrap"><section class="mast"><div><div class="label" id="kind"></div><h1 id="name"></h1><p>Follow each requirement from brief to promise.</p></div><svg id="fold" viewBox="0 0 345 150" aria-hidden="true"></svg></section>
+<div class="bar"><div id="stats"></div><div class="line actions"><button id="export">Export report ↓</button><button class="ink" id="ai">✦ Nebius review</button></div></div>
+<div class="desk"><section class="list"><div class="line top"><h2>Requirements</h2><button id="filter">Open only</button></div><div id="rows"></div></section><article id="detail" aria-live="polite"></article></div>
+<footer><span id="mode"></span><span>Review aid only · Check every source before approval.</span></footer></main>
+<dialog id="editor"><form id="source"><div class="line"><h2>Compare documents</h2><button type="button" class="close">Close ×</button></div><p>One requirement or response per line. Use up to 30 lines per document. Your edits stay in memory until you reload.</p>
+<label>Project name<input id="project" required maxlength="65"></label><label>01 &nbsp; Brief<textarea id="brief" rows="6" required></textarea></label><label>02 &nbsp; Proposal<textarea id="offer" rows="6" required></textarea></label><p id="error" role="alert"></p><button class="ink">Run local comparison →</button></form></dialog>
+<dialog id="review"><div class="line"><h2>Nebius review</h2><button class="close">Close ×</button></div><p id="info"></p><form id="send" hidden><label>Review access code<input type="password" id="pass" required autocomplete="off"></label><button class="ink" id="submitAI">Send both texts to Nebius →</button></form></dialog>
+<script type="module" src="workspace.js"></script></html>
+
